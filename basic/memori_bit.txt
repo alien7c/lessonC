@@ -1,0 +1,100 @@
+CATATAN PENGENALAN KOMPUTER UNTUK PEMULA C
+==========================================
+
+1. BIT
+------
+Bit adalah satuan terkecil di komputer. Setiap bit hanya punya
+dua kemungkinan nilai: 0 atau 1.
+
+Komputer tidak mengenal huruf atau angka seperti kita. Semuanya
+disimpan sebagai deretan bit.
+
+Contoh:
+    0 = 0000
+    1 = 0001
+    2 = 0010
+    3 = 0011
+
+2. BYTE
+-------
+1 byte = 8 bit.
+
+Dengan 8 bit, ada 2^8 = 256 kombinasi nilai.
+- Tipe char biasanya 1 byte.
+- Rentang unsigned char: 0 sampai 255.
+
+3. MEMORI (RAM)
+---------------
+Memori adalah tempat sementara program menyimpan data saat
+dijalankan. Memori terdiri dari banyak sel, dan setiap sel
+punya alamat unik, seperti nomor rumah.
+
+Variabel di C sebenarnya adalah nama untuk sebuah lokasi di
+memori.
+
+    int umur = 20;
+
+Artinya: C menyediakan ruang memori untuk int (biasanya 4 byte)
+dan memberi nama "umur" untuk ruang tersebut.
+
+4. UKURAN TIPE DATA
+-------------------
+Ukuran tipe data menentukan berapa banyak byte yang dipakai.
+Nilainya bisa berbeda di tiap komputer. Periksa dengan sizeof.
+
+Perkiraan umum pada sistem 64-bit:
+- char   : 1 byte
+- int    : 4 byte
+- float  : 4 byte
+- double : 8 byte
+- pointer: 8 byte
+
+5. OVERFLOW
+-----------
+Setiap tipe punya batas. Jika nilai melewati batas, hasilnya
+bisa salah tanpa peringatan.
+
+Contoh unsigned char:
+    unsigned char x = 255;
+    x = x + 1;   -> hasilnya 0
+
+6. BILANGAN BIASA, BINER, DAN HEX
+---------------------------------
+Di komputer, data sering ditampilkan dalam bentuk lain:
+
+    Desimal (basis 10): 10
+    Biner   (basis 2) : 1010
+    Hex     (basis 16): A
+
+Di C, hex ditulis dengan awalan 0x, misalnya 0x1F (= 31 desimal).
+
+7. ALAMAT DAN POINTER
+---------------------
+Setiap lokasi memori punya alamat. Pointer adalah variabel yang
+menyimpan alamat tersebut.
+
+    int nilai = 42;
+    int *p = &nilai;
+
+- &nilai : alamat dari nilai
+- *p     : isi dari alamat yang disimpan p
+
+Alamat biasanya ditampilkan dalam hex, misalnya 0x7ffd5c3a.
+
+8. HAL YANG PERLU DIINGAT
+-------------------------
+- Data di komputer adalah bit dan byte.
+- Tipe data menentukan ukuran dan rentang nilai.
+- Variabel adalah nama untuk lokasi di memori.
+- Pointer menyimpan alamat, bukan nilai itu sendiri.
+- Pointer harus diisi sebelum dipakai, dan jangan didereferensi
+  jika bernilai NULL.
+- Nilai alamat berbeda setiap kali program dijalankan.
+
+9. LATIHAN SINGKAT
+------------------
+- Hitung berapa kombinasi yang bisa disimpan dalam 4 bit.
+  (Jawaban: 2^4 = 16)
+- Ubah 1101 biner ke desimal.
+  (Jawaban: 13)
+- Cari ukuran int di komputermu dengan sizeof(int).
