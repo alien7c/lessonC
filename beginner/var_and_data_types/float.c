@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    //declare variables
+    //variables
     //float: 32-bit, about 6-7 significant digits
     float bodyTemp = 36.6f;
     float fuelLiters = 42.75f;

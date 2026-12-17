@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    //declare variables
+    //variables
     //plain char: holds a single character, stored as a small integer
     char letter = 'A';
 

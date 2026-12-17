@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    //declare variables
+    //variables
     //SIGNED: can be negative
     short outdoorTemp = -4;
     int seaLevelAltitude = -430;

@@ -1,7 +1,7 @@
 #include <stdio.h> // printf to display the literal values
 
 int main(void) {
-    //declare variables
+    //variables
     // Decimal integer literal: number of items in a shopping cart
     int cartItems = 42;
 

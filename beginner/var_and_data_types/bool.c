@@ -2,7 +2,7 @@
 #include <stdbool.h> // provides bool, true, false
 
 int main(void) {
-    //declare variables
+    //variables
     //bool: can only be true/1 or false/0
     bool isRaining = true;
     bool isLoggedIn = false;

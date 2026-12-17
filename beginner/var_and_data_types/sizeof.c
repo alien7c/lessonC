@@ -2,7 +2,7 @@
 #include <limits.h> // CHAR_BIT, SHRT_MAX, INT_MAX, LONG_MAX
 
 int main(void) {
-    //declare variables
+    //variables
     char letter = 'A';
     signed char smallTemp = -10;
     unsigned char batteryPercent = 87;
